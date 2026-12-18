@@ -8,7 +8,7 @@ Walk with WASD or arrow keys and drag to look. Shift increases speed. In flight 
 
 The model compares an interpretation of the district around AD 320 to a simplified modern ruin state. Dimensions, the decorative program, crowds and the surrounding urban fabric are approximate. Use the History page for site-specific sources.
 
-The film combines Blender Cycles views of the same models with depth-based camera animation and a synthesized stereo score. The web copy is compressed for playback.
+The film renders the same district with a custom Metal renderer, animated crowds, moving cameras, real-time shadows and a synthesized stereo score. The web copy is compressed for playback.
 
 ## Sources and credits
 
@@ -16,3 +16,4 @@ The film combines Blender Cycles views of the same models with depth-based camer
 - [Museo della Civiltà Romana](https://www.museociviltaromana.it/en/node/22995) for the Constantine-period city model.
 - [Three.js](https://threejs.org), release 171. See THREE-LICENSE.txt.
 - Poly Haven CC0 textures [Monastery stone floor](https://polyhaven.com/a/monastery_stone_floor), [Cobblestone floor 03](https://polyhaven.com/a/cobblestone_floor_03), [White sandstone blocks 02](https://polyhaven.com/a/white_sandstone_blocks_02), [Grassy cobblestone](https://polyhaven.com/a/grassy_cobblestone), and [Clay roof tiles](https://polyhaven.com/a/clay_roof_tiles).
+- The sky uses the CC0 panorama [Kloofendal 48d Partly Cloudy (Pure Sky)](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) from Poly Haven.
